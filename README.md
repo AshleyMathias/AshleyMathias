@@ -65,8 +65,8 @@ open_to:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AshleyMathias&show_icons=true&count_private=true&theme=github_dark&hide_border=true&title_color=F97316&icon_color=238636&text_color=c9d1d9&bg_color=0d1117&rank_icon=github" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshleyMathias&layout=compact&hide_border=true&theme=github_dark&title_color=F97316&text_color=c9d1d9&bg_color=0d1117&langs_count=8" height="165" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=AshleyMathias&show_icons=true&count_private=true&theme=github_dark&hide_border=true&title_color=F97316&icon_color=238636&text_color=c9d1d9&bg_color=0d1117&rank_icon=github" height="165" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AshleyMathias&layout=compact&hide_border=true&theme=github_dark&title_color=F97316&text_color=c9d1d9&bg_color=0d1117&langs_count=8" height="165" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=AshleyMathias&theme=github-dark-blue&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=238636&background=0d1117&sideLabels=c9d1d9&dates=888888" alt="GitHub Streak" />
 
