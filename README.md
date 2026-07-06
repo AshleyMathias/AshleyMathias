@@ -56,17 +56,27 @@ class AshleyMathias:
 
 <br/>
 
+<!-- ============================================================
+     STATS SECTION
+     Note: github-readme-stats / streak-stats are shared public
+     Vercel instances and occasionally rate-limit or time out.
+     count_private=true added so private contributions count too.
+     If a card fails to load, it's the upstream service, not your
+     markdown — just refresh, or self-host (see note at bottom).
+     ============================================================ -->
 <div align="center">
 <table>
 <tr>
 <td>
-<img src="https://github-readme-stats.vercel.app/api?username=AshleyMathias&show_icons=true&theme=github_dark&hide_border=true&title_color=F97316&icon_color=238636&text_color=c9d1d9&bg_color=0d1117" />
+<img src="https://github-readme-stats.vercel.app/api?username=AshleyMathias&show_icons=true&count_private=true&theme=github_dark&hide_border=true&title_color=F97316&icon_color=238636&text_color=c9d1d9&bg_color=0d1117" alt="Ashley's GitHub Stats" />
 </td>
 <td>
-<img src="https://streak-stats.demolab.com?user=AshleyMathias&theme=github-dark-blue&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=238636&background=0d1117&sideLabels=c9d1d9&dates=888888" />
+<img src="https://streak-stats.demolab.com?user=AshleyMathias&theme=github-dark-blue&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=238636&background=0d1117&sideLabels=c9d1d9&dates=888888" alt="Ashley's GitHub Streak" />
 </td>
 </tr>
 </table>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshleyMathias&layout=compact&hide_border=true&theme=github_dark&title_color=F97316&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="Top Languages" />
 </div>
 
 ---
@@ -238,10 +248,10 @@ class AshleyMathias:
       <td>Autonomous LangChain agents break goals → tasks → roadmaps via Streamlit</td>
       <td align="center"><a href="https://github.com/AshleyMathias/Deep-Agents-LangChain">→</a></td>
     </tr>
-       <tr>
+    <tr>
       <td align="center"><strong>Incremental Context Builder MCP</strong></td>
       <td>Context building in MCP</td>
-      <td>Eductaional Demo for Understanding Incremental Context Building in MCP</td>
+      <td>Educational demo for understanding incremental context building in MCP</td>
       <td align="center"><a href="https://github.com/AshleyMathias/Incremental-Context-Building-MCP">→</a></td>
     </tr>
   </tbody>
@@ -291,3 +301,15 @@ class AshleyMathias:
 
 <!-- FOOTER WAVE -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:F97316&height=120&section=footer" width="100%" />
+
+<!-- ============================================================
+     If the stats/streak cards above ever stop rendering again:
+     1. It's almost always the shared public instance being
+        rate-limited/down, not a markdown issue.
+     2. Test the URL directly in a browser tab — if it 404s or
+        spins forever, the service is the problem.
+     3. Long-term fix: deploy your own copy of
+        github-readme-stats (https://github.com/anuraghazra/github-readme-stats)
+        or github-readme-streak-stats to Vercel under your own
+        account, then swap the domain in the <img> src.
+     ============================================================ -->
