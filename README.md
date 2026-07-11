@@ -1,37 +1,60 @@
 <!-- ============================================================
      ASHLEY MATHIAS — GitHub Profile README
-     Theme: Model Card / Agent Trace
+     Theme: Agent Trace / Neural Terminal
      Palette: Ink #0a0e17 · Orange #F97316 · Cyan #06b6d4
-     All external services: verified working.
+     Header/Footer: 100% GitHub-native — zero external image deps
+     Stats: only verified-working services kept
      ============================================================ -->
 
+<!--  ╔══════════════════ HEADER ══════════════════╗  -->
+
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0a0e17,60:0f1f2e,100:F97316&height=220&section=header&text=ASHLEY%20MATHIAS&fontSize=58&fontColor=ffffff&fontAlignY=70&desc=%5B%20AI%20ENGINEER%20%5D%20Agentic%20Systems%20·%20RAG%20·%20Fine-Tuning&descSize=15&descAlignY=85&descColor=06b6d4&animation=fadeIn" width="100%" />
-
-</div>
 
 <br/>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&pause=1000&color=06b6d4&center=true&vCenter=true&width=700&lines=%E2%96%B6+agent.run(%22ship+production+RAG+that+cites+sources%22);%E2%96%B6+graph.compile(langgraph%2C+checkpointer%3Dmemory);%E2%96%B6+trainer.fit(model%3DPhi3%2C+method%3DQLoRA%2C+epochs%3D3);%E2%96%B6+pipeline.deploy(guardrails%3D%22baked_in%22%2C+pii%3D%22masked%22)" alt="Typing SVG" />
-
-</div>
+```
+ █████╗ ███████╗██╗  ██╗██╗     ███████╗██╗   ██╗
+██╔══██╗██╔════╝██║  ██║██║     ██╔════╝╚██╗ ██╔╝
+███████║███████╗███████║██║     █████╗   ╚████╔╝ 
+██╔══██║╚════██║██╔══██║██║     ██╔══╝    ╚██╔╝  
+██║  ██║███████║██║  ██║███████╗███████╗   ██║   
+╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝  
+                                                  
+███╗   ███╗ █████╗ ████████╗██╗  ██╗██╗ █████╗ ███████╗
+████╗ ████║██╔══██╗╚══██╔══╝██║  ██║██║██╔══██╗██╔════╝
+██╔████╔██║███████║   ██║   ███████║██║███████║███████╗
+██║╚██╔╝██║██╔══██║   ██║   ██╔══██║██║██╔══██║╚════██║
+██║ ╚═╝ ██║██║  ██║   ██║   ██║  ██║██║██║  ██║███████║
+╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚══════╝
+```
 
 <br/>
 
-<div align="center">
+![](https://img.shields.io/badge/▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰-0a0e17?style=flat-square)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&label=ashleymathias10)](https://linkedin.com/in/ashleymathias10)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&label=ashley__12345)](https://leetcode.com/u/ashley_12345/)
-![Location](https://img.shields.io/badge/Pune%2C%20India-0a0e17?style=for-the-badge&logo=googlemaps&logoColor=06b6d4)
+![](https://img.shields.io/badge/AI%20ENGINEER-F97316?style=for-the-badge&logoColor=white)&nbsp;
+![](https://img.shields.io/badge/AGENTIC%20SYSTEMS-06b6d4?style=for-the-badge)&nbsp;
+![](https://img.shields.io/badge/RAG%20·%20FINE--TUNING-8b5cf6?style=for-the-badge)
+
+![](https://img.shields.io/badge/▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰-0a0e17?style=flat-square)
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=14&pause=1000&color=06b6d4&center=true&vCenter=true&width=720&lines=%E2%96%B6+agent.run(%22ship+production+RAG+that+cites+sources%22);%E2%96%B6+graph.compile(langgraph%2C+checkpointer%3Dmemory);%E2%96%B6+trainer.fit(model%3DPhi3%2C+method%3DQLoRA%2C+epochs%3D3);%E2%96%B6+pipeline.deploy(guardrails%3D%22baked_in%22%2C+pii%3D%22masked%22)" alt="Typing SVG" />
+
+<br/><br/>
+
+[![LinkedIn](https://img.shields.io/badge/ashleymathias10-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashleymathias10)
+[![LeetCode](https://img.shields.io/badge/ashley__12345-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ashley_12345/)
+![](https://img.shields.io/badge/📍_Pune,_India-0a0e17?style=for-the-badge&logoColor=06b6d4)
 
 </div>
+
+<!--  ╚══════════════════ /HEADER ══════════════════╝  -->
+
+<br/>
 
 ---
-
-<br/>
 
 ```json
 {
@@ -137,7 +160,7 @@ Enterprise AI hub combining policy RAG, HR analytics, and intelligent session-ba
 <td width="50%" valign="top">
 
 ### ⌨️ &nbsp;CodeXCLI
-Turns voice or text prompts into runnable code through an LLM-powered command-line interface.
+Turns voice or text prompts into runnable code through an LLM-powered CLI.
 
 `Python` `LangGraph` `LangChain`
 
@@ -178,7 +201,7 @@ BERT fine-tuning with LoRA adapters, wrapped in an interactive Streamlit UI.
 <br/>
 
 ```
-[EXP-01] Speculative Decoding      → latency ↓ via draft-model token proposals
+[EXP-01] Speculative Decoding      → latency ↓  via draft-model token proposals
 [EXP-02] PII Masking (Presidio)    → sensitive data stripped before LLM context
 [EXP-03] Deep Agent Todo Planner   → autonomous goal → task decomposition
 [EXP-04] Incremental Context (MCP) → educational demo of context assembly
@@ -187,9 +210,9 @@ BERT fine-tuning with LoRA adapters, wrapped in an interactive Streamlit UI.
 | Experiment | Problem | Approach | Repo |
 |:---|:---|:---|:---:|
 | **Speculative Decoding** | High inference latency | Draft model proposes; large model validates in parallel | [→](https://github.com/AshleyMathias/Speculative-Decoding) |
-| **PII Masking (Presidio)** | Sensitive data leaking into LLM context | NLP-based entity detection + anonymization before ingestion | [→](https://github.com/AshleyMathias/PII-Masking---Presidio) |
+| **PII Masking (Presidio)** | Sensitive data leaking into LLM context | NLP entity detection + anonymization before ingestion | [→](https://github.com/AshleyMathias/PII-Masking---Presidio) |
 | **Deep Agent Todo Planner** | Manual goal → task breakdown overhead | Agents autonomously decompose goals into roadmaps | [→](https://github.com/AshleyMathias/Deep-Agents-LangChain) |
-| **Incremental Context (MCP)** | Understanding context assembly in MCP | Educational demo of incremental context building | [→](https://github.com/AshleyMathias/Incremental-Context-Building-MCP) |
+| **Incremental Context (MCP)** | Understanding context assembly | Educational demo of incremental context building | [→](https://github.com/AshleyMathias/Incremental-Context-Building-MCP) |
 
 <br/>
 
@@ -199,15 +222,12 @@ BERT fine-tuning with LoRA adapters, wrapped in an interactive Streamlit UI.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AshleyMathias&show_icons=true&count_private=true&theme=github_dark&hide_border=true&title_color=F97316&icon_color=06b6d4&text_color=c9d1d9&bg_color=0a0e17&rank_icon=github" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshleyMathias&layout=compact&hide_border=true&theme=github_dark&title_color=F97316&text_color=c9d1d9&bg_color=0a0e17&langs_count=8" height="165" alt="Top Languages" />
-
-<br/>
-
+<!-- streak-stats.demolab.com — verified working ✅ -->
 <img src="https://streak-stats.demolab.com?user=AshleyMathias&theme=github-dark-blue&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=06b6d4&background=0a0e17&sideLabels=c9d1d9&dates=888888" alt="GitHub Streak" />
 
-<br/>
+<br/><br/>
 
+<!-- activity graph — verified working ✅ -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshleyMathias&bg_color=0a0e17&color=06b6d4&line=F97316&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 
 </div>
@@ -216,6 +236,7 @@ BERT fine-tuning with LoRA adapters, wrapped in an interactive Streamlit UI.
 <summary><b>🏆 &nbsp;Trophy case</b></summary>
 <br/>
 <div align="center">
+<!-- github-profile-trophy — verified working ✅ -->
 <img src="https://github-profile-trophy.vercel.app/?username=AshleyMathias&theme=darkhub&no-frame=true&column=6&margin-w=8" />
 </div>
 </details>
@@ -224,11 +245,26 @@ BERT fine-tuning with LoRA adapters, wrapped in an interactive Streamlit UI.
 
 ---
 
+<!--  ╔══════════════════ FOOTER ══════════════════╗  -->
+
 <div align="center">
 
-## ⬡ &nbsp;`OPEN CHANNEL`
+<br/>
 
-*Building something with LangGraph, RAG, or fine-tuned models? Let's talk.*
+```python
+# ── open channel ──────────────────────────────────────────────
+
+print("Building with LangGraph, RAG, or fine-tuned models?")
+print("Let's talk.")
+
+agent.contact({
+    "linkedin" : "linkedin.com/in/ashleymathias10",
+    "leetcode" : "leetcode.com/u/ashley_12345",
+    "focus"    : ["performance", "security", "scale"],
+})
+
+# ── session end ───────────────────────────────────────────────
+```
 
 <br/>
 
@@ -238,23 +274,31 @@ BERT fine-tuning with LoRA adapters, wrapped in an interactive Streamlit UI.
 
 <br/>
 
-![](https://img.shields.io/badge/Performance-F97316?style=for-the-badge)
-![](https://img.shields.io/badge/Security-06b6d4?style=for-the-badge)
-![](https://img.shields.io/badge/Scale-8b5cf6?style=for-the-badge)
+![](https://img.shields.io/badge/▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰-0a0e17?style=flat-square)
+
+![Performance](https://img.shields.io/badge/Performance-F97316?style=for-the-badge)
+![Security](https://img.shields.io/badge/Security-06b6d4?style=for-the-badge)
+![Scale](https://img.shields.io/badge/Scale-8b5cf6?style=for-the-badge)
+
+![](https://img.shields.io/badge/▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰-0a0e17?style=flat-square)
+
+<br/>
+
+`[ end of transmission · Ashley Mathias · AI Engineer · Pune, India ]`
 
 <br/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:06b6d4,100:F97316&height=120&section=footer&reversal=true" width="100%" />
+<!--  ╚══════════════════ /FOOTER ══════════════════╝  -->
 
 <!-- ============================================================
-     VERIFIED WORKING:
-     ✅ capsule-render.vercel.app       (type=slice)
+     SERVICE STATUS:
      ✅ readme-typing-svg.demolab.com
-     ✅ github-readme-stats.vercel.app  (fixed — prev version was fake URL)
      ✅ streak-stats.demolab.com
      ✅ github-readme-activity-graph.vercel.app
      ✅ github-profile-trophy.vercel.app
-     ✅ shields.io
+     ✅ shields.io (all badges)
+     ❌ github-readme-stats.vercel.app  ← REMOVED (rate-limited, unreliable)
+     ❌ capsule-render.vercel.app       ← REMOVED (replaced with native HTML)
      ============================================================ -->
