@@ -1,278 +1,230 @@
 <!-- ============================================================
-     ASHLEY MATHIAS — GitHub Profile README
-     Theme: Professional / Agent Trace
-     Palette: Ink #0a0e17 · Orange #F97316 · Cyan #06b6d4
-     Zero unreliable external deps (no capsule-render, no
-     github-readme-stats, no trophy widget — all prone to
-     rate-limiting / blank renders on GitHub's dark theme)
+     ASHLEY MATHIAS — GitHub Profile README v2
+     Theme: "Signal" — minimal terminal / circuit accents
+     Accent Colors: Orange #F97316 · Green #238636 · Ink #0d1117
      ============================================================ -->
 
-<!--  ╔══════════════════ HEADER ══════════════════╗  -->
-
 <div align="center">
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a3520,100:F97316&height=180&section=header&text=ASHLEY%20MATHIAS&fontSize=52&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" />
 
-# Ashley Mathias
+### `AI Engineer · Agentic Systems · RAG at Production Scale`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=06b6d4&center=true&vCenter=true&width=560&lines=AI+Engineer;Agentic+Systems+%7C+RAG+%7C+Fine-Tuning" alt="Typing SVG" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=13&pause=1000&color=8b93a1&center=true&vCenter=true&width=720&lines=%E2%96%B6+agent.run(%22ship+production+RAG+that+cites+sources%22);%E2%96%B6+graph.compile(langgraph%2C+checkpointer%3Dmemory);%E2%96%B6+trainer.fit(model%3DPhi3%2C+method%3DQLoRA%2C+epochs%3D3);%E2%96%B6+pipeline.deploy(guardrails%3D%22baked_in%22%2C+pii%3D%22masked%22)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=800&color=F97316&center=true&vCenter=true&width=600&lines=designing+multi-agent+systems+with+LangGraph;shipping+RAG+pipelines+that+survive+production;fine-tuning+open+models+with+LoRA+%2F+PEFT;automating+workflows+with+n8n" alt="Typing SVG" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashleymathias10)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ashley_12345/)
-![Location](https://img.shields.io/badge/Pune,_India-2d333b?style=for-the-badge&logo=googlemaps&logoColor=06b6d4)
-
-<br/>
+[![LinkedIn](https://img.shields.io/badge/-Ashley%20Mathias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashleymathias10)
+[![LeetCode](https://img.shields.io/badge/-ashley__12345-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ashley_12345/)
+![Location](https://img.shields.io/badge/-Pune%2C%20India-238636?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
-<!--  ╚══════════════════ /HEADER ══════════════════╝  -->
-
 <br/>
 
-## Profile
-
-```json
-{
-  "id"          : "ashley-mathias",
-  "object"      : "engineer",
-  "type"        : "AI / Agentic Systems",
-  "location"    : "Pune, India",
-  "status"      : "active — shipping production AI",
-
-  "capabilities": [
-    "multi-agent orchestration (LangGraph)",
-    "retrieval-augmented generation at scale",
-    "open-weight model fine-tuning (LoRA / QLoRA)",
-    "LLM pipeline automation (n8n + FastAPI)",
-    "PII masking + guardrails — baked in, not bolted on"
-  ],
-
-  "philosophy"  : "fine-tune a small model before reaching for a big one",
-  "open_to"     : ["collaborations", "research discussions", "hard problems"]
-}
-```
-
-<br/>
-
-## Stack
-
-<table width="100%">
-<tr><th align="left" width="18%">Layer</th><th align="left">Tools</th></tr>
-<tr>
-<td>Agents & LLMs</td>
-<td>
-<img src="https://img.shields.io/badge/LangChain-064e3b?style=flat-square" />
-<img src="https://img.shields.io/badge/LangGraph-065f46?style=flat-square" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Anthropic-1c1c1c?style=flat-square" />
-<img src="https://img.shields.io/badge/HuggingFace-FFD700?style=flat-square&logo=huggingface&logoColor=black" />
-</td>
-</tr>
-<tr>
-<td>Retrieval & Vectors</td>
-<td>
-<img src="https://img.shields.io/badge/ChromaDB-0e4f96?style=flat-square" />
-<img src="https://img.shields.io/badge/FAISS-1a202c?style=flat-square" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td>Fine-Tuning</td>
-<td>
-<img src="https://img.shields.io/badge/LoRA-5b21b6?style=flat-square" />
-<img src="https://img.shields.io/badge/QLoRA-6d28d9?style=flat-square" />
-<img src="https://img.shields.io/badge/PEFT-7c3aed?style=flat-square" />
-<img src="https://img.shields.io/badge/Gemma-E8503A?style=flat-square" />
-<img src="https://img.shields.io/badge/Phi--3-004880?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td>Backend & Infra</td>
-<td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td>Automation</td>
-<td>
-<img src="https://img.shields.io/badge/n8n-F35421?style=flat-square&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/REST-b91c1c?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td>Data & ML</td>
-<td>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/NLP-0f4c81?style=flat-square" />
-</td>
-</tr>
-</table>
-
-<br/>
-
-## Agent Registry — deployed systems
-
-```python
-# How I wire agents that don't fall over in prod
-
-from langgraph.graph import StateGraph, END
-from langgraph.checkpoint.memory import MemorySaver
-
-workflow = StateGraph(AgentState)
-workflow.add_node("retrieve",  retriever_node)   # RAG — cites sources
-workflow.add_node("reason",    llm_node)          # chain-of-thought
-workflow.add_node("act",       tool_node)         # grounded actions
-workflow.add_node("guard",     guardrail_node)    # PII mask + safety
-
-workflow.set_entry_point("retrieve")
-workflow.add_conditional_edges("reason", router)
-app = workflow.compile(checkpointer=MemorySaver())
-```
-
-<br/>
+## `01` Signal Check
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
-**🛡️ SecureFix AI**
-AutoFix DevSecOps agent — detects vulnerabilities and generates AI-powered remediations automatically.
+```yaml
+engineer: Ashley Mathias
+based_in: Pune, India
+role: AI Engineer
 
-`Python` `LangChain` `LangGraph` `FastAPI` `Anthropic`
-[→ View repo](https://github.com/AshleyMathias/SecureFix-AI)
+builds:
+  - Multi-agent systems (LangGraph)
+  - Retrieval-augmented generation
+  - Fine-tuned open-weight models
+  - LLM-driven automation (n8n)
 
-</td>
-<td width="50%" valign="top">
+currently: shipping production AI,
+           one agent at a time 🚀
 
-**🤖 OpenClaw Bot**
-Enterprise assistant handling policy RAG, support ticketing, notifications, and live session chat.
-
-`FastAPI` `LangGraph` `ChromaDB` `OpenAI`
-[→ View repo](https://github.com/AshleyMathias/OpenClaw---Bot)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🏢 Agentic Node**
-Enterprise AI hub combining policy RAG, HR analytics, and intelligent session-based conversations.
-
-`FastAPI` `LangGraph` `ChromaDB` `OpenAI`
-[→ View repo](https://github.com/AshleyMathias/Agentic-Node)
+open_to:
+  - collaborations
+  - research discussions
+  - hard AI problems
+```
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
-**⌨️ CodeXCLI**
-Turns voice or text prompts into runnable code through an LLM-powered CLI.
+**What I actually spend time on**
 
-`Python` `LangGraph` `LangChain`
-[→ View repo](https://github.com/AshleyMathias/CodeXCLI-CursorAI-)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**📄 GenAI Architectural Model**
-Surgical Q&A over local PDFs via a LangChain RAG pipeline with desktop GUI.
-
-`Python` `LangChain` `RAG` `Tkinter`
-[→ View repo](https://github.com/AshleyMathias/GenAI-Architectural-Model)
-
-</td>
-<td width="50%" valign="top">
-
-**🔩 Fine-Tuning With LoRA**
-BERT fine-tuning with LoRA adapters, wrapped in an interactive Streamlit UI.
-
-`Python` `Streamlit` `LoRA` `PEFT`
-[→ View repo](https://github.com/AshleyMathias/fine_tuning_with_lora-main-)
+- 🧠 Designing agent graphs that don't fall over in prod
+- 📚 Building retrieval pipelines that cite their sources
+- 🔧 Fine-tuning small models instead of reaching for big ones
+- 🛡️ Baking guardrails and PII masking into the pipeline, not bolting them on after
+- ⚙️ Wiring it all together with FastAPI + n8n so it actually ships
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-## Research Log — experiments & ablations
-
-| Experiment | Problem | Approach | Repo |
-|:---|:---|:---|:---:|
-| **Speculative Decoding** | High inference latency | Draft model proposes; large model validates in parallel | [→](https://github.com/AshleyMathias/Speculative-Decoding) |
-| **PII Masking (Presidio)** | Sensitive data leaking into LLM context | NLP entity detection + anonymization before ingestion | [→](https://github.com/AshleyMathias/PII-Masking---Presidio) |
-| **Deep Agent Todo Planner** | Manual goal → task breakdown overhead | Agents autonomously decompose goals into roadmaps | [→](https://github.com/AshleyMathias/Deep-Agents-LangChain) |
-| **Incremental Context (MCP)** | Understanding context assembly | Educational demo of incremental context building | [→](https://github.com/AshleyMathias/Incremental-Context-Building-MCP) |
-
-<br/>
-
-## Telemetry
-
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=AshleyMathias&theme=github-dark-blue&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=06b6d4&background=0a0e17&sideLabels=c9d1d9&dates=888888" alt="GitHub Streak" />
+<img src="https://github-stats-extended.vercel.app/api?username=AshleyMathias&show_icons=true&count_private=true&theme=github_dark&hide_border=true&title_color=F97316&icon_color=238636&text_color=c9d1d9&bg_color=0d1117&rank_icon=github" height="165" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AshleyMathias&layout=compact&hide_border=true&theme=github_dark&title_color=F97316&text_color=c9d1d9&bg_color=0d1117&langs_count=8" height="165" alt="Top Languages" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AshleyMathias&bg_color=0a0e17&color=06b6d4&line=F97316&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+<img src="https://streak-stats.demolab.com?user=AshleyMathias&theme=github-dark-blue&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=238636&background=0d1117&sideLabels=c9d1d9&dates=888888" alt="GitHub Streak" />
 
 </div>
-
-<br/>
 
 ---
 
-<!--  ╔══════════════════ FOOTER ══════════════════╗  -->
+## `02` Stack
 
 <div align="center">
 
-<br/>
-
-**Let's build something.**
-
-Working with LangGraph, RAG, or fine-tuned models? Reach out.
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashleymathias10)
-&nbsp;
-[![LeetCode](https://img.shields.io/badge/Practice_Arena-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ashley_12345/)
-
-<br/>
-
-![Performance](https://img.shields.io/badge/Performance-F97316?style=for-the-badge)
-![Security](https://img.shields.io/badge/Security-06b6d4?style=for-the-badge)
-![Scale](https://img.shields.io/badge/Scale-8b5cf6?style=for-the-badge)
-
-<br/>
-
-<sub>Ashley Mathias · AI Engineer · Pune, India</sub>
-
-<br/>
+| Layer | Tools |
+|---|---|
+| **Agents / LLM** | ![LangChain](https://img.shields.io/badge/LangChain-1a4731?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-14532d?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-1a1a1a?style=flat-square) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD700?style=flat-square&logo=huggingface&logoColor=black) |
+| **Retrieval** | ![ChromaDB](https://img.shields.io/badge/ChromaDB-1e5799?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-2c3e50?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) |
+| **Fine-Tuning** | ![LoRA](https://img.shields.io/badge/LoRA-6b21a8?style=flat-square) ![PEFT](https://img.shields.io/badge/PEFT-5b21b6?style=flat-square) ![QLoRA](https://img.shields.io/badge/QLoRA-7c3aed?style=flat-square) ![Gemma](https://img.shields.io/badge/Gemma-E8503A?style=flat-square) ![Phi--3](https://img.shields.io/badge/Phi--3-004880?style=flat-square) |
+| **Infra / Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Automation** | ![n8n](https://img.shields.io/badge/n8n-F35421?style=flat-square&logo=n8n&logoColor=white) ![REST](https://img.shields.io/badge/REST%20API-e74c3c?style=flat-square) |
+| **Data / ML** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-6d28d9?style=flat-square) |
 
 </div>
 
-<!--  ╚══════════════════ /FOOTER ══════════════════╝  -->
+---
+
+## `03` Featured Builds
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ SecureFix AI
+AutoFix DevSecOps agent — detects vulnerabilities and generates AI-powered remediations automatically.
+`Python` `LangChain` `LangGraph` `FastAPI` `Anthropic`
+**[→ View repo](https://github.com/AshleyMathias/SecureFix-AI)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 OpenClaw Bot
+Enterprise assistant handling policy RAG, support ticketing, notifications, and live session chat.
+`FastAPI` `LangGraph` `ChromaDB` `OpenAI`
+**[→ View repo](https://github.com/AshleyMathias/OpenClaw---Bot)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏢 Agentic Node
+Enterprise AI hub combining policy RAG, HR analytics, and intelligent session-based conversations.
+`FastAPI` `LangGraph` `ChromaDB` `OpenAI`
+**[→ View repo](https://github.com/AshleyMathias/Agentic-Node)**
+
+</td>
+<td width="50%" valign="top">
+
+### ⌨️ CodeXCLI
+Turns voice or text prompts into runnable code through an LLM-powered command-line tool.
+`Python` `LangGraph` `LangChain`
+**[→ View repo](https://github.com/AshleyMathias/CodeXCLI-CursorAI-)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 GenAI Architectural Model
+Surgical Q&A over local PDFs using a LangChain RAG pipeline with a desktop GUI.
+`Python` `LangChain` `RAG` `Tkinter`
+**[→ View repo](https://github.com/AshleyMathias/GenAI-Architectural-Model)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🔩 Fine-Tuning With LoRA
+BERT fine-tuning using LoRA adapters, wrapped in an interactive Streamlit UI.
+`Python` `Streamlit` `LoRA` `PEFT`
+**[→ View repo](https://github.com/AshleyMathias/fine_tuning_with_lora-main-)**
+
+</td>
+</tr>
+</table>
+
+---
+
+## `04` Research Notes
+
+<p align="center"><em>Working through real LLM constraints, one experiment at a time.</em></p>
+
+<table width="100%">
+<thead>
+<tr><th align="left">Concept</th><th align="left">Problem</th><th align="left">Core Idea</th><th></th></tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Speculative Decoding</strong></td>
+<td>High inference latency</td>
+<td>Small draft model proposes tokens, large model validates in parallel</td>
+<td align="center"><a href="https://github.com/AshleyMathias/Speculative-Decoding">→</a></td>
+</tr>
+<tr>
+<td><strong>PII Masking (Presidio)</strong></td>
+<td>Sensitive data leaking into LLM context</td>
+<td>NLP-based detection and anonymization before ingestion</td>
+<td align="center"><a href="https://github.com/AshleyMathias/PII-Masking---Presidio">→</a></td>
+</tr>
+<tr>
+<td><strong>Deep Agent Todo Planner</strong></td>
+<td>Manual goal → task breakdown overhead</td>
+<td>Autonomous agents decompose goals into tasks and roadmaps via Streamlit</td>
+<td align="center"><a href="https://github.com/AshleyMathias/Deep-Agents-LangChain">→</a></td>
+</tr>
+<tr>
+<td><strong>Incremental Context Builder (MCP)</strong></td>
+<td>Understanding context assembly in MCP</td>
+<td>Educational demo of incremental context building</td>
+<td align="center"><a href="https://github.com/AshleyMathias/Incremental-Context-Building-MCP">→</a></td>
+</tr>
+</tbody>
+</table>
+
+---
+
+## `05` Activity Log
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AshleyMathias&bg_color=0d1117&color=238636&line=F97316&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<details>
+<summary><b>🏆 Trophy case</b></summary>
+<br/>
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=AshleyMathias&theme=darkhub&no-frame=true&column=6&margin-w=8" width="100%" />
+</div>
+</details>
+
+---
+
+<div align="center">
+
+### `06` Open Channel
+
+Building something with LangGraph, RAG, or agentic workflows? Let's talk.
+
+[![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashleymathias10)
+[![LeetCode](https://img.shields.io/badge/Practice%20Arena-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ashley_12345/)
+
+![Focus](https://img.shields.io/badge/Focus-Performance%20%7C%20Security%20%7C%20Scale-F97316?style=for-the-badge)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:238636,100:F97316&height=100&section=footer" width="100%" />
 
 <!-- ============================================================
-     SERVICE STATUS:
-     ✅ readme-typing-svg.demolab.com
-     ✅ streak-stats.demolab.com
-     ✅ github-readme-activity-graph.vercel.app
-     ✅ shields.io (all badges)
-     ❌ github-readme-stats.vercel.app   ← REMOVED (rate-limited)
-     ❌ github-profile-trophy.vercel.app ← REMOVED (blank/broken render)
-     ❌ capsule-render.vercel.app        ← REMOVED (replaced w/ native md)
-     ❌ ASCII block-letter art           ← REMOVED (not professional enough)
+     Stats/streak note: these run on shared public Vercel
+     instances and can occasionally rate-limit. If a card ever
+     goes blank, it's the upstream service — try refreshing, or
+     self-host github-readme-stats / streak-stats under your own
+     Vercel account for a permanent fix.
      ============================================================ -->
