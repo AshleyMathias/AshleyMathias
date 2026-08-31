@@ -185,6 +185,12 @@ BERT fine-tuning using LoRA adapters, wrapped in an interactive Streamlit UI.
 <td>Educational demo of incremental context building</td>
 <td align="center"><a href="https://github.com/AshleyMathias/Incremental-Context-Building-MCP">→</a></td>
 </tr>
+<tr>
+<td><strong>Ephemeral Container POC</strong></td>
+<td>Isolation of Harmful Code From Your System</td>
+<td>Ephemeral Docker sandbox for executing AI-generated Python safely.</td>
+<td align="center"><a href="https://github.com/AshleyMathias/Ephemeral-Container-POC">→</a></td>
+</tr>
 </tbody>
 </table>
 
