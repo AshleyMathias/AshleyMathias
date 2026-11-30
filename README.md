@@ -1,27 +1,43 @@
 <!-- ============================================================
-     ASHLEY MATHIAS — GitHub Profile README v2
-     Theme: "Signal" — minimal terminal / circuit accents
-     Accent Colors: Orange #F97316 · Green #238636 · Ink #0d1117
+     ASHLEY MATHIAS — GitHub Profile README
+     Theme: Neural Intelligence × Autonomous Systems
      ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a3520,100:F97316&height=180&section=header&text=ASHLEY%20MATHIAS&fontSize=52&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" />
-
-### `AI Engineer · Agentic Systems · RAG at Production Scale`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=800&color=F97316&center=true&vCenter=true&width=600&lines=designing+multi-agent+systems+with+LangGraph;shipping+RAG+pipelines+that+survive+production;fine-tuning+open+models+with+LoRA+%2F+PEFT;automating+workflows+with+n8n" alt="Typing SVG" />
+<!-- AI ENGINEERING ANIMATION -->
+<img src="./assets/ai-engineer-banner.gif"
+     width="100%"
+     alt="Ashley Mathias | AI Engineer | Building Intelligent Systems" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/-Ashley%20Mathias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashleymathias10)
-[![LeetCode](https://img.shields.io/badge/-ashley__12345-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ashley_12345/)
-![Location](https://img.shields.io/badge/-Pune%2C%20India-238636?style=for-the-badge&logo=googlemaps&logoColor=white)
+<!-- ENGINEERING IDENTITY -->
+<h3>
+  AI Engineer · Agentic Systems · Applied AI
+</h3>
+
+<p>
+  Engineering intelligent systems through research, experimentation
+  and production-focused development.
+</p>
+
+<br/>
+
+<!-- SOCIAL & DEVELOPER LINKS -->
+<a href="https://linkedin.com/in/ashleymathias10">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/u/ashley_12345/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<img src="https://img.shields.io/badge/Pune-India-238636?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 </div>
 
 <br/>
-
 ## `01` Signal Check
 
 <table width="100%">
