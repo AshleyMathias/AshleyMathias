@@ -162,6 +162,12 @@ BERT fine-tuning using LoRA adapters, wrapped in an interactive Streamlit UI.
 </thead>
 <tbody>
 <tr>
+<td><strong>AgentGuard</strong></td>
+<td>AI Agent forgets your rules</td>
+<td>A Light weight, version-controlled compliance instruction framework for AI Coding Agent</td>
+<td align="center"><a href="https://github.com/AshleyMathias/AgentGuard">→</a></td>
+</tr>
+<tr>
 <td><strong>Speculative Decoding</strong></td>
 <td>High inference latency</td>
 <td>Small draft model proposes tokens, large model validates in parallel</td>
