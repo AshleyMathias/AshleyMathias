@@ -6,9 +6,9 @@
 <div align="center">
 
 <!-- AI ENGINEERING ANIMATION -->
-<img src="./assets/ai-engineer-banner.gif"
+<img src="./assets/ashley-ai-engineer-banner.gif"
      width="100%"
-     alt="Ashley Mathias | AI Engineer | Building Intelligent Systems" />
+     alt="Ashley Mathias - AI Engineer" />
 
 <br/>
 
